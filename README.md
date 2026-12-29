@@ -104,6 +104,11 @@ Claude Code 等 agent-skill 格式）：把整个文件夹放进你的 skills �
 在 **WorkBuddy** 中：`安装技能 → 从文件夹导入`，或直接把本目录复制到
 `~/.workbuddy/skills/`。
 
+如果还需要核验参考文献的真实性（伪造 / 错配检测），或对 CHI/HCI 论文做全流程审稿，
+可以搭配同系列的另外两个 skill：[ref-check](https://github.com/Imad7777/ref-check)
+（Crossref / arXiv 逐条核验引用）与 [chi-review](https://github.com/Imad7777/CHI-Review)
+（审稿撰写 / 自查 / 外部审查三模式）。
+
 ## 目录结构 / Repository Layout
 
 ```
@@ -224,6 +229,8 @@ python highlight_citations.py paper.pdf --quotes-file quotes.txt --dry-run
 [`SKILL.md`](SKILL.md) at the repo root is a complete agent skill (in the WorkBuddy / Claude Code agent-skill format): drop the whole folder into your skills directory, and the agent can run the full pipeline — read the quote → pick keywords → highlight → verify — while you write your literature review, including judgment-heavy situations such as "the first citation doesn't match its classic source."
 
 In **WorkBuddy**: `Install Skill → Import from folder`, or simply copy this directory to `~/.workbuddy/skills/`.
+
+For reference-authenticity verification (fabricated / mismatched citations) or a full CHI/HCI peer-review workflow, pair this with the two companion skills in the same series: [ref-check](https://github.com/Imad7777/ref-check) (verifies every citation against Crossref / arXiv) and [chi-review](https://github.com/Imad7777/CHI-Review) (drafting, self-audit, and external-review modes for CHI reviews).
 
 ## Repository Layout
 
