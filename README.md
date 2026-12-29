@@ -104,11 +104,6 @@ Claude Code 等 agent-skill 格式）：把整个文件夹放进你的 skills �
 在 **WorkBuddy** 中：`安装技能 → 从文件夹导入`，或直接把本目录复制到
 `~/.workbuddy/skills/`。
 
-如果还需要核验参考文献的真实性（伪造 / 错配检测），或对 CHI/HCI 论文做全流程审稿，
-可以搭配同系列的另外两个 skill：[ref-check](https://github.com/Imad7777/ref-check)
-（Crossref / arXiv 逐条核验引用）与 [chi-review](https://github.com/Imad7777/CHI-Review)
-（审稿撰写 / 自查 / 外部审查三模式）。
-
 ## 目录结构 / Repository Layout
 
 ```
@@ -129,6 +124,14 @@ paper-citation-tracer/
 
 完整的实战经验清单（扫描版 OCR 文档、`max_n` 失控、xref 警告、"第一篇引文
 对不上出处"）见 [SKILL.md 的「已知陷阱」章节](SKILL.md#已知陷阱)。
+
+## 相关技能 / Related Skills
+
+- **[ref-check](https://github.com/Imad7777/ref-check)** —— 参考文献真实性核验：逐条比对
+  Crossref / arXiv 官方元数据，检测伪造与错配引用（回答"这篇文献存不存在"；
+  与本工具正交互补：本工具回答"引得对不对"）。
+- **[chi-review](https://github.com/Imad7777/CHI-Review)** —— CHI/HCI 论文审稿全流程
+  Agent Skill：撰写 / 自查 / 外部审查三模式，每条批评挂证据锚点。
 
 ## License
 
@@ -230,8 +233,6 @@ python highlight_citations.py paper.pdf --quotes-file quotes.txt --dry-run
 
 In **WorkBuddy**: `Install Skill → Import from folder`, or simply copy this directory to `~/.workbuddy/skills/`.
 
-For reference-authenticity verification (fabricated / mismatched citations) or a full CHI/HCI peer-review workflow, pair this with the two companion skills in the same series: [ref-check](https://github.com/Imad7777/ref-check) (verifies every citation against Crossref / arXiv) and [chi-review](https://github.com/Imad7777/CHI-Review) (drafting, self-audit, and external-review modes for CHI reviews).
-
 ## Repository Layout
 
 ```
@@ -250,6 +251,11 @@ paper-citation-tracer/
 ## Known Pitfalls
 
 The full battle-tested checklist (scanned/OCR'd documents, `max_n` blowups, xref warnings, "the first citation doesn't match its classic source") lives in the [Known Pitfalls section of SKILL.md](SKILL.md#已知陷阱).
+
+## Related Skills
+
+- **[ref-check](https://github.com/Imad7777/ref-check)** — reference-authenticity verification: checks every citation against official Crossref / arXiv metadata to catch fabricated or mismatched references (answers "does this paper exist"; orthogonal to this tool, which answers "is it cited correctly").
+- **[chi-review](https://github.com/Imad7777/CHI-Review)** — a full-workflow agent skill for reviewing CHI/HCI papers: drafting, self-audit, and external-review modes, with every criticism anchored to evidence.
 
 ## License
 
