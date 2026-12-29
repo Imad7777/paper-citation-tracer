@@ -1,5 +1,7 @@
 # paper-citation-tracer
 
+**中文** · [English](README_EN.md)
+
 **给论文写作用的引文溯源工具：给一段引文，自动在 PDF 原文里定位对应句子并标黄——核验"这句引文到底出不出自这篇文献"。**
 Trace any quote back to its exact source in the PDF — and highlight it.
 
